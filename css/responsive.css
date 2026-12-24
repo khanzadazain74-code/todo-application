@@ -1,0 +1,8 @@
+/* Small screens */
+@media (max-width: 600px) {
+  body { padding: 20px 12px; }
+  .task-form { flex-direction: column; align-items: stretch; }
+  .filters button { flex: 1; }
+  .task { flex-wrap: wrap; }
+  .actions { width: 100%; justify-content: flex-end; }
+}
